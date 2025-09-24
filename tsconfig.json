@@ -1,0 +1,18 @@
+{
+  "extends": "expo/tsconfig.base",
+  "compilerOptions": {
+    "strict": true,
+    "baseUrl": ".",
+    "paths": {
+      "@assets/*": [
+        "assets/*"
+      ]
+    }
+  },
+  "include": [
+    "app/**/*",
+    "firebaseConfig.ts",
+    "authContext.tsx",
+    "images.d.ts"
+  ]
+}
